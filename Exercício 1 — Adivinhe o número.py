@@ -1,0 +1,7 @@
+print('🔮 Bem-vindo ao truque de mágica!' )
+print('Pense em um número de 1 a 10...')
+input('Pronto? aperte Enter para continuar...')
+print('🧠 Estou lendo a sua mente...')
+input('Concentrando enrgia...Aperte Enter')
+print('✨ O número que você pensou foi...7!')
+print("😱 Acertei?! Eu sou um gênio ou não? 😂")
